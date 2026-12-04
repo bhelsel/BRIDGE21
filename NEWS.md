@@ -1,3 +1,7 @@
+# BRIDGE 1.0.1
+
+- Fix error in the NTG-EDSD file where number of columns was hard-coded as 3 (maximum)
+
 # BRIDGE 1.0.0
 
 - Cleaned up plot functions to improve consistency and reduce code when possible

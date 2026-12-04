@@ -32,6 +32,8 @@ ntgedsd_scores <-
 
 ntgedsd_scores[date] <- ntgedsd_df[date]
 
+ntgcols <- length(ntgedsd_scores[[date]])
+
 fq("sections/cognition/latex/ntgedsd.tex", type = "input")
 
 ntgedsd_scores %>%
@@ -46,8 +48,8 @@ ntgedsd_scores %>%
     values_from = value
   ) %>%
   BRIDGE21::flex_table(
-    widths = c(3, rep(1.15, 3)),
-    align = c("left", rep("center", 3))
+    widths = c(3, rep(1.15, ntgcols)),
+    align = c("left", rep("center", ntgcols))
   )
 
 fq(type = "newpage")
