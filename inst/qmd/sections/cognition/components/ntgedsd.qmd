@@ -32,7 +32,7 @@ ntgedsd_scores <-
 
 ntgedsd_scores[date] <- ntgedsd_df[date]
 
-ntgcols <- length(ntgedsd_scores[[date]])
+ntgcols <- min(3, length(ntgedsd_scores[[date]]))
 
 fq("sections/cognition/latex/ntgedsd.tex", type = "input")
 
